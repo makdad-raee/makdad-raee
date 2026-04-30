@@ -20,11 +20,15 @@ Currently, I am expanding my academic foundation by pursuing a Master of Science
 
 ---
 
-### 🛠 Tech Stack & Practices
+### 🛠 Tech Stack & Tools
 
-* **Mobile Development:** Flutter, Dart
-* **State Management:** BLoC
-* **Architecture:** Clean Architecture, Repository Pattern
-* **Testing:** TDD (Unit & Widget Testing)
-* **Backend & Cloud:** Firebase (Auth, Firestore, Cloud Functions)
-* **Languages:** Arabic (Native), German (B2), English
+<p align="left">
+  <img src="https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
+  <img src="https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase" alt="Firebase" />
+  <img src="https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
+</p>
+
+**⚙️ Core Practices:** 
+`Clean Architecture` • `BLoC Pattern` • `Test-Driven Development (TDD)` • `Mobile DevOps`
